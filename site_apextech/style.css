@@ -1,0 +1,275 @@
+/* Reset Básico de estilos */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corpo do site em Dark Mode */
+body {
+  background-color: #0f172a; /* Slate escuro */
+  color: #f8fafc; /* Branco gelo */
+  overflow-x: hidden;
+}
+
+/* Cabeçalho de Navegação (Navbar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: rgba(15, 23, 42, 0.95); /* Semi-transparente */
+    border-bottom: 1px solid #1e293b;
+    position: fixed;
+    top: 0%;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Estilo do logotipo */
+.logo { 
+    font-size: 24px;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.logo span {
+    color: #3b82f6; /* Azul neon de destaque */
+}
+
+/* Links da Navbar */
+.nav-links a {
+    color: #94a3b8; /* Cinza azulado */
+    text-decoration: none;
+    margin: 0 15px; /* Espaço entre links */
+    font-weight: 500;
+    transition: color 0.3s; 
+}
+
+.nav-links a:hover {
+    color: #3b82f6;
+}
+
+/* Botão de contato no topo */
+.btn-contato-topo {
+    background-color: transparent;
+    color: #3b82f6;
+    border: 1px solid #3b82f6;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-contato-topo:hover {
+   background-color: #3b82f6;
+   color: #f8fafc;
+   box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+/* Seção Principal (Hero Section) */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px 20px;
+    background: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%); 
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #f8fafc;
+}
+
+/* Gradiente moderno no texto "IA de ponta" */
+.hero-content h1 span {
+    background: linear-gradient(135deg, #3b82f6, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #94a3b8;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* Botões da Hero */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #10b981;
+    border: 1px solid #10b981;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(16, 185, 129, 0.1);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   NOVA SEÇÃO: SEÇÃO DE SOLUÇÕES (CARDS)[cite: 1]
+   ========================================= */
+
+.solucoes {
+    padding: 100px 8% 80px 8%;
+    background-color: #0f172a; /* Mantém o slate escuro[cite: 1] */
+    text-align: center;
+}
+
+/* Título da Seção */
+.section-title {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    color: #f8fafc;
+}
+
+/* Gradiente no texto "Soluções" */
+.section-title span {
+    background: linear-gradient(135deg, #3b82f6, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Container que alinha os cards com Grid */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; /* Espaçamento entre cartões */
+}
+
+/* Estilo individual de cada Card[cite: 1] */
+.card {
+    background-color: #1e293b; /* Fundo cinza médio para contraste[cite: 1] */
+    border: 1px solid #334155;  /* Borda sutil */
+    padding: 40px 30px;
+    border-radius: 0px;        /* Deixei em 0px para nosso teste prático! */
+    text-align: left;
+    transition: all 0.3s ease; /* Suavidade no hover */
+}
+
+/* Ícone */
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* Título interno do card */
+.card h3 {
+    font-size: 20px;
+    color: #f8fafc;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Texto descritivo do card[cite: 1] */
+.card p {
+    color: #94a3b8; /* Cinza azulado[cite: 1] */
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Efeito Hover interativo (O cartão cresce e acende a borda) */
+.card:hover {
+    transform: scale(1.1);       /* Deixei em scale(1.1) para nosso teste prático! */
+    border-color: #3b82f6;       /* Borda azul neon ao passar o mouse */
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.15); /* Brilho neon */
+}
+.contato {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.contato-form {
+    max-width: 600px;
+    margin: 40px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+/* Estiliza todos os inputs e a textarea do formulário */
+.contato-form input, 
+.contato-form textarea {
+    background-color: #1e293b; /* Fundo cinza escuro igual ao dos cards */
+    color: #f8fafc; /* Letras em branco gelo */
+    border: 1px solid #334155; /* Borda sutil */
+    padding: 15px 20px; /* Espaço confortável para digitar dentro do campo */
+    border-radius: 6px; /* Cantos levemente arredondados */
+    font-size: 16px;
+    outline: none; /* Tira aquela borda preta padrão que o navegador coloca */
+    transition: all 0.3s ease; /* Suavidade ao clicar no campo */
+}
+
+/* Deixa o campo de mensagem (textarea) com uma altura mínima e impede que mude a largura */
+.contato-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+/* Quando o usuário clica no campo (efeito de Focus) */
+.contato-form input:focus, 
+.contato-form textarea:focus {
+    border-color: #3b82f6; /* A borda acende em azul neon */
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.25); /* Brilho azul sutil */
+}
+/* Estilo do botão de enviar */
+.contato-form button {
+    background-color: #3b82f6; /* Azul neon padrão do site */
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no botão (Hover) */
+.contato-form button:hover {
+    background-color: #2563eb; /* Azul um pouco mais escuro */
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); /* Brilho azul */
+    transform: translateY(-2px); /* Sobe de leve */
+}
